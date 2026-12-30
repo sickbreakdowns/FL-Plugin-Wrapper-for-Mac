@@ -1,0 +1,7 @@
+build*/
+alt/
+__pycache__/
+.DS_Store
+*.component
+*.pkg
+_to_delete/

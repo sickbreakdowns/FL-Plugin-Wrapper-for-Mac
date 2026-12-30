@@ -1,0 +1,13 @@
+#!/bin/bash
+# Laeuft am Ende der Installation: Presets und Startzustand anlegen, Plugin-Liste von macOS auffrischen
+if [ "$(id -u)" -eq 0 ]; then # nur zur Sicherheit, eigentlich laeuft das Paket als normaler Nutzer
+    user=$(stat -f %Su /dev/console)
+    exec sudo -u "$user" -H /bin/bash "$0" "$@"
+fi
+HOME=$(eval echo "~$(id -un)"); export HOME
+mkdir -p "${HOME:?}/Library/Logs"
+exec > "$HOME/Library/Logs/FL Plugin Wrapper Installer.log" 2>&1
+cd "$(dirname "$0")" || exit 0
+/usr/bin/perl setup.pl
+killall -9 AudioComponentRegistrar
+exit 0 # Ohne Presets laufen die Plugins trotzdem

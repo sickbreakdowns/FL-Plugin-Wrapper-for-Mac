@@ -1,0 +1,95 @@
+# Every plugin, one per line. Never change the codes of an existing plugin, Logic projects refer to them.
+# Target|Name in Logic|Folder in FL Studio|AU code|AU maker (one per plugin)|Effect|New lock|Group|Sidechain
+FLEX|FLEX|FLEX|Flex|Twlf|0|0|instrument|0
+TransistorBass|Transistor Bass|Transistor Bass|Trbs|Twl2|0|0|instrument|0
+KeplerExo|Kepler Exo|Kepler Exo|Kpex|Twl3|0|0|instrument|0
+Sakura|Sakura|Sakura|Skra|Twl4|0|0|instrument|0
+Harmor|Harmor|Harmor|Hrmr|Twl8|0|1|instrument|0
+Harmless|Harmless|Harmless|Hrml|Twl9|0|1|instrument|0
+ToxicBiohazard|Toxic Biohazard|Toxic Biohazard|Txfl|Twlh|0|1|bridge|0
+Fl3xOsc|3x Osc|3x Osc|Fw01|Tx01|0|1|instrument|0
+Autogun|Autogun|Autogun|Fw02|Tx02|0|1|instrument|0
+BassDrum|BassDrum|BassDrum|Fw03|Tx03|0|1|instrument|0
+BeepMap|BeepMap|BeepMap|Fw04|Tx04|0|1|instrument|0
+BooBass|BooBass|BooBass|Fw05|Tx05|0|1|instrument|0
+Drumpad|Drumpad|Drumpad|Fw06|Tx06|0|1|instrument|0
+FruitKick|Fruit Kick|Fruit Kick|Fw07|Tx07|0|1|instrument|0
+FruityDX10|Fruity DX10|Fruity DX10|Fw08|Tx08|0|1|instrument|0
+Kepler|Kepler|Kepler|Fw09|Tx09|0|1|instrument|0
+Morphine|Morphine|Morphine|Fw0a|Tx0a|0|1|instrument|0
+Ogun|Ogun|Ogun|Fw0b|Tx0b|0|1|instrument|0
+Plucked|Plucked!|Plucked!|Fw0c|Tx0c|0|1|instrument|0
+PoiZone|PoiZone|PoiZone|Fw0d|Tx0d|0|1|instrument|0
+Sawer|Sawer|Sawer|Fw0e|Tx0e|0|1|instrument|0
+Sytrus|Sytrus|Sytrus|Fw0f|Tx0f|0|1|instrument|0
+PitchShifter|FL Pitch Shifter|Pitch Shifter|Pisf|Twl5|1|0|effect|0
+LowLifter|Low Lifter|Low Lifter|Lwlf|Twl6|1|0|effect|0
+Transporter|Transporter|Transporter|Trsp|Twl7|1|0|effect|1
+PitchHiker|PitchHiker|PitchHiker|Pthk|Twle|1|1|effect|0
+Transmitter|Transmitter|Transmitter|Trmt|Twlg|1|1|effect|1
+GrossBeat|Gross Beat|Gross Beat|Grbt|Twlc|1|1|effect|0
+Soundgoodizer|Soundgoodizer|Soundgoodizer|Sgdz|Twld|1|1|effect|0
+Distructor|Distructor|Distructor|Fw0g|Tx0g|1|1|effect|0
+EQUO|EQUO|EQUO|Fw0h|Tx0h|1|1|effect|0
+Effector|Effector|Effector|Fw0i|Tx0i|1|1|effect|0
+Emphasis|Emphasis|Emphasis|Fw0j|Tx0j|1|1|effect|0
+Emphasizer|Emphasizer|Emphasizer|Fw0k|Tx0k|1|1|effect|0
+FrequencyShifter|Frequency Shifter|Frequency Shifter|Fw0l|Tx0l|1|1|effect|1
+FrequencySplitter|Frequency Splitter|Frequency Splitter|Fw0m|Tx0m|1|1|effect|0
+HyperChorus|Hyper Chorus|Hyper Chorus|Fw0n|Tx0n|1|1|effect|0
+LuxeVerb|LuxeVerb|LuxeVerb|Fw0o|Tx0o|1|1|effect|1
+Maximus|Maximus|Maximus|Fw0p|Tx0p|1|1|effect|0
+MultibandDelay|Multiband Delay|Multiband Delay|Fw0q|Tx0q|1|1|effect|0
+Pressure|Pressure|Pressure|Fw0r|Tx0r|1|1|effect|1
+Spreader|Spreader|Spreader|Fw0s|Tx0s|1|1|effect|0
+TransientProcessor|Transient Processor|Transient Processor|Fw0t|Tx0t|1|1|effect|0
+Tuner|Tuner|Tuner|Fw0u|Tx0u|1|1|effect|0
+VintageChorus|Vintage Chorus|Vintage Chorus|Fw0v|Tx0v|1|1|effect|0
+VintagePhaser|Vintage Phaser|Vintage Phaser|Fw0w|Tx0w|1|1|effect|0
+WaveCandy|Wave Candy|Wave Candy|Fw0x|Tx0x|1|1|effect|0
+Fruity7BandEQ|Fruity 7 Band EQ|Fruity 7 Band EQ|Fw0y|Tx0y|1|1|fruity|0
+FruityBalance|Fruity Balance|Fruity Balance|Fw0z|Tx0z|1|1|fruity|0
+FruityBassBoost|Fruity Bass Boost|Fruity Bass Boost|Fw10|Tx10|1|1|fruity|0
+FruityBloodOverdrive|Fruity Blood Overdrive|Fruity Blood Overdrive|Fw11|Tx11|1|1|fruity|0
+FruityCenter|Fruity Center|Fruity Center|Fw12|Tx12|1|1|fruity|0
+FruityChorus|Fruity Chorus|Fruity Chorus|Fw13|Tx13|1|1|fruity|0
+FruityCompressor|Fruity Compressor|Fruity Compressor|Fw14|Tx14|1|1|fruity|1
+FruityConvolver|Fruity Convolver|Fruity Convolver|Fw15|Tx15|1|1|fruity|0
+FruitydBmeter|Fruity dB meter|Fruity dB meter|Fw16|Tx16|1|1|fruity|0
+FruityDelay|Fruity Delay|Fruity Delay|Fw17|Tx17|1|1|fruity|0
+FruityDelay2|Fruity Delay 2|Fruity Delay 2|Fw18|Tx18|1|1|fruity|0
+FruityDelay3|Fruity Delay 3|Fruity Delay 3|Fw19|Tx19|1|1|fruity|0
+FruityDelayBank|Fruity Delay Bank|Fruity Delay Bank|Fw1a|Tx1a|1|1|fruity|0
+FruityFastDist|Fruity Fast Dist|Fruity Fast Dist|Fw1b|Tx1b|1|1|fruity|0
+FruityFastLP|Fruity Fast LP|Fruity Fast LP|Fw1c|Tx1c|1|1|fruity|0
+FruityFilter|Fruity Filter|Fruity Filter|Fw1d|Tx1d|1|1|fruity|0
+FruityFlanger|Fruity Flanger|Fruity Flanger|Fw1e|Tx1e|1|1|fruity|0
+FruityFlangus|Fruity Flangus|Fruity Flangus|Fw1f|Tx1f|1|1|fruity|0
+FruityFreeFilter|Fruity Free Filter|Fruity Free Filter|Fw1g|Tx1g|1|1|fruity|0
+FruityLimiter|Fruity Limiter|Fruity Limiter|Fw1h|Tx1h|1|1|fruity|1
+FruityLovePhilter|Fruity Love Philter|Fruity Love Philter|Fw1i|Tx1i|1|1|fruity|0
+FruityMultibandCompressor|Fruity Multiband Compressor|Fruity Multiband Compressor|Fw1j|Tx1j|1|1|fruity|0
+FruityMute2|Fruity Mute 2|Fruity Mute 2|Fw1k|Tx1k|1|1|fruity|0
+FruityPanOMatic|Fruity PanOMatic|Fruity PanOMatic|Fw1l|Tx1l|1|1|fruity|0
+FruityParametricEQ|Fruity Parametric EQ|Fruity Parametric EQ|Fw1m|Tx1m|1|1|fruity|0
+FruityParametricEQ2|Fruity Parametric EQ 2|Fruity Parametric EQ 2|Fw1n|Tx1n|1|1|fruity|0
+FruityPhaseInverter|Fruity Phase Inverter|Fruity Phase Inverter|Fw1o|Tx1o|1|1|fruity|0
+FruityPhaser|Fruity Phaser|Fruity Phaser|Fw1p|Tx1p|1|1|fruity|0
+FruityReeverb|Fruity Reeverb|Fruity Reeverb|Fw1q|Tx1q|1|1|fruity|0
+FruityReeverb2|Fruity Reeverb 2|Fruity Reeverb 2|Fw1r|Tx1r|1|1|fruity|0
+FruityScratcher|Fruity Scratcher|Fruity Scratcher|Fw1s|Tx1s|1|1|fruity|0
+FruitySoftClipper|Fruity Soft Clipper|Fruity Soft Clipper|Fw1t|Tx1t|1|1|fruity|0
+FruitySpectroman|Fruity Spectroman|Fruity Spectroman|Fw1u|Tx1u|1|1|fruity|0
+FruitySqueeze|Fruity Squeeze|Fruity Squeeze|Fw1v|Tx1v|1|1|fruity|0
+FruityStereoEnhancer|Fruity Stereo Enhancer|Fruity Stereo Enhancer|Fw1w|Tx1w|1|1|fruity|0
+FruityStereoShaper|Fruity Stereo Shaper|Fruity Stereo Shaper|Fw1x|Tx1x|1|1|fruity|0
+FruityVocoder|Fruity Vocoder|Fruity Vocoder|Fw1y|Tx1y|1|1|fruity|0
+FruityWaveShaper|Fruity WaveShaper|Fruity WaveShaper|Fw1z|Tx1z|1|1|fruity|0
+FPC|FPC|FPC|Fw20|Tx20|0|1|experimental|0
+FruityGranulizer|Fruity Granulizer|Fruity Granulizer|Fw21|Tx21|0|1|experimental|0
+FruitySlicer|Fruity Slicer|Fruity Slicer|Fw22|Tx22|0|1|experimental|0
+FruitySlicer2|Fruity Slicer 2|Fruity Slicer 2|Fw23|Tx23|0|1|experimental|0
+Slicex|Slicex|Slicex|Fw24|Tx24|0|1|experimental|0
+WaveTraveller|Wave Traveller|Wave Traveller|Fw25|Tx25|0|1|experimental|0
+Edison|Edison|Edison|Fw26|Tx26|1|1|experimental|0
+Vocodex|Vocodex|Vocodex|Fw27|Tx27|1|1|effect|1
